@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1420"><meta name="description" content="Browse all 299 Project+ 3.2.1 Versus selections. Compare blast zones, measure platforms and explore stage collision outlines."><title>Project+ Stage Atlas</title>
+<style>
+:root{color-scheme:dark;--bg:#0c141e;--panel:#111e2c;--edge:#27394a;--fill:#192b3d;--muted:#9bb1c7;--ink:#ebf4fb;--mint:#54e0b2;--blue:#7cbdff;--pink:#ff7381;--gold:#ffcf71;--purple:#c5a4ff}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45}button,input,select{font:inherit;color:inherit;font-size:.9rem;border:1px solid #33485c;border-radius:6px;background:var(--panel);padding:8px 12px;min-width:0}button,select,label{cursor:pointer}button:hover,select:hover{background:var(--fill);border-color:#516b83}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--mint);outline-offset:2px}button.active,button[aria-selected=true]{background:#173e3b;color:#83f2d0;border-color:#307961}button.clear{border:none;background:none;color:var(--muted);padding:4px}button.strong{background:var(--mint);color:#071f1b;font-weight:700;border-color:transparent}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239bb1c7' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 9px center;max-width:100%}select:hover{background-color:var(--fill)}header,.row,.brand,.buttons,.statbar,.toggle,.key{display:flex;align-items:center}header{justify-content:space-between;padding:13px 24px;background:#0f1a27;border-bottom:1px solid var(--edge);gap:10px}.brand{font-size:1.18rem;font-weight:720;gap:10px;letter-spacing:-.03em}.brand svg{width:34px;height:32px}.small,small{font-size:.8rem;color:var(--muted)}.brand small{font-size:.78rem;letter-spacing:0;padding:2px 7px;border:1px solid var(--edge);border-radius:4px;margin-left:4px;font-weight:500}.buttons{gap:6px;flex-wrap:wrap}.buttons button{padding:6px 11px}.row{gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}#layout{display:grid;grid-template-columns:275px minmax(0,1fr);height:calc(100dvh - 65px)}aside{border-right:1px solid var(--edge);padding:18px 12px 0;display:flex;flex-direction:column;min-height:0;background:#0e1926}.search{width:100%;padding:10px 12px;background:#09121c}.filters{margin:10px 0 14px;display:flex;gap:6px}.filters select{flex:1;font-size:.88rem}.overline{font-size:.75rem;letter-spacing:.11em;color:var(--muted);font-weight:650;text-transform:uppercase}.hint{color:var(--muted);font-size:.875rem}.list{overflow:auto;margin:10px -5px 0 0;padding:0 5px 16px 0;scrollbar-color:#3a5166 transparent}.list button{background:none;display:flex;align-items:center;text-align:left;justify-content:space-between;border:1px solid transparent;width:100%;gap:9px;padding:10px;font-size:.9rem;color:#c8d9e7}.list button:hover{background:#192b3b}.list button.active{background:#173933;color:var(--mint);font-weight:640;border-left:3px solid var(--mint)}.list small{font-family:monospace;flex:none;font-size:.8rem}.list .active small{color:var(--mint)}main{padding:20px clamp(16px,2.5vw,42px) 52px;overflow:auto;min-width:0}#inner{max-width:1580px;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.55rem,2.2vw,2.25rem);line-height:1.13;letter-spacing:-.04em}h2{font-size:1.12rem;letter-spacing:-.02em;margin-bottom:8px}h3{font-size:.99rem;margin:12px 0 5px}a{color:var(--mint)}#route{margin-top:10px}#route button{font-size:.88rem;padding:6px 12px}#route select{max-width:350px}#sub{margin-top:6px}.topright{max-width:100%}.topright select{max-width:230px}#meta{color:var(--muted);font-size:.87rem;margin-bottom:5px}.stage{border:1px solid #30465a;border-radius:10px;background:#09131f;margin-top:16px;overflow:hidden}.stagebar{background:var(--panel);padding:9px 14px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.toggle,.key{font-size:.87rem;gap:6px;white-space:nowrap}.toggle input{width:15px;height:15px;padding:0;margin:0;accent-color:currentColor}.toggles{display:flex;gap:15px;flex-wrap:wrap;align-items:center}.tools{display:flex;gap:4px}.tools button{font-size:.87rem;padding:4px 9px;background:#17283a}.tools button:hover{background:#283e51}.plot{height:clamp(350px,46vh,620px);width:100%;position:relative;overflow:hidden}canvas{width:100%;height:100%;display:block;cursor:crosshair;touch-action:none}#coord{font: .82rem ui-monospace,monospace;color:#b1c7d8;position:absolute;left:12px;bottom:9px;pointer-events:none;background:#09131fdd;border-radius:3px;padding:3px 5px}#desc{position:absolute;top:9px;left:13px;pointer-events:none;color:#cbdcea;font-size:.8rem;background:#0b1622e6;padding:4px 8px;border-radius:5px;max-width:75%}#desc:empty{display:none}.legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:.85rem;padding:9px 14px;color:#c2d4e4;border-top:1px solid var(--edge)}.legend i{display:inline-block;width:17px;height:3px;background:currentColor;border-radius:3px}.legend span{display:inline-flex;align-items:center;gap:6px}.legend i.circle{width:8px;height:8px;border-radius:50%}.legend b{margin-left:auto;font-weight:500;font-size:.82rem}.statbar{display:grid;grid-template-columns:repeat(6,1fr);margin:16px 0 14px;gap:8px}.stat{padding:0 12px;border-left:1px solid var(--edge);min-width:0}.stat:first-child{padding-left:0;border:none}.stat span{color:var(--muted);font-size:.85rem;display:block}.stat strong{font-variant-numeric:tabular-nums;display:block;font-size:clamp(1.1rem,1.5vw,1.55rem);letter-spacing:-.03em;font-weight:620;margin-top:3px}.tabs{display:flex;gap:20px;overflow:auto;border-bottom:1px solid var(--edge);margin-top:18px}.tabs button{border:none;background:none;white-space:nowrap;padding:9px 0 10px;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);font-size:.95rem}.tabs button.active{color:var(--mint);border-color:var(--mint)}.tabs button:hover{color:var(--ink)}.pane{padding:15px 0}.pane p,dialog p{font-size:.96rem;line-height:1.58;color:#c8d8e7;margin:0 0 10px}.pane .hint{font-size:.88rem}.scroller{overflow:auto;border:1px solid var(--edge);border-radius:7px;max-height:490px;margin:12px 0 20px}table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}td,th{padding:8px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid #203043}th{position:sticky;top:0;z-index:1;color:#adc3d7;background:#172636;font-weight:570}tr:last-child td{border-bottom:none}tr:hover td{background:#142838}td:first-child,th:first-child{text-align:left}td.wrap{white-space:normal;min-width:170px;text-align:left}.label{color:#9ab6d2;font-size:.87rem}#records{display:flex;gap:10px;flex-wrap:wrap}#records:empty{display:none}#records label,#motion label{display:flex;align-items:center;gap:6px;min-width:0;max-width:100%;font-size:.85rem;color:var(--muted)}#records select,#motion select{font-size:.87rem;padding-top:6px;padding-bottom:6px;max-width:240px}#records{margin-top:10px}#motion{border-top:1px solid var(--edge);background:#101e2d;padding:9px 14px}#motion:empty{display:none}input[type=range]{padding:0;flex:1;min-width:90px;accent-color:var(--mint);cursor:pointer}#motion button{padding:5px 12px}#motion output{font-size:.84rem;font-variant-numeric:tabular-nums;min-width:106px;text-align:right}.warning{padding:9px 13px;margin:10px 0;font-size:.87rem;color:#ffdc95;background:#362c1f;border-left:3px solid var(--gold)}dialog{background:var(--panel);border:1px solid #394e62;color:var(--ink);border-radius:12px;max-height:88dvh;width:min(96vw,780px);padding:22px}dialog::backdrop{background:#040b13cc}dialog#catalog{width:min(97vw,1460px)}dialog h2{font-size:1.3rem}#catalog .scroller{max-height:62vh}#catalog th{cursor:pointer}#catalog td:first-child{position:sticky;left:0;background:#112335}#catalog td button{padding:1px 0;color:var(--mint);border:none;background:none;text-align:left}details{margin:13px 0}summary{cursor:pointer;color:var(--blue)}code{color:#b8d0e7;overflow-wrap:anywhere}.mono{font: .84rem ui-monospace,monospace;word-break:break-all}#mobile{display:none}#loading{padding:60px;color:var(--muted)}[hidden]{display:none!important}
+@media (max-width:1050px){#layout{grid-template-columns:220px minmax(0,1fr)}main{padding:16px}header{padding:12px 16px}.toggles{gap:12px}.stat{padding:0 7px}.stat span{font-size:.78rem}.brand{font-size:1.08rem}.list button{padding:8px}.plot{height:390px}}@media(max-width:790px){header{padding:10px 12px;flex-wrap:wrap}.brand{font-size:1.05rem}.brand small{font-size:.76rem}.brand svg{width:28px}#layout{height:auto;display:block}aside{display:none;position:fixed;z-index:4;inset:0 auto 0 0;width:min(90vw,360px);box-shadow:0 0 0 100vw #030912aa}aside.open{display:flex}#mobile{display:inline-block}main{padding:16px 12px 35px}.plot{height:clamp(275px,67vw,400px)}.statbar{grid-template-columns:repeat(3,1fr);row-gap:12px}.stat:nth-child(4){border:none;padding-left:0}.legend,.stagebar{gap:10px;padding:9px}.legend b{margin-left:0}.tabs{gap:17px}#route select{max-width:95%}#records select{max-width:min(63vw,285px)}.topright select{max-width:70vw}#coord{font-size:.75rem}.stage{margin-top:12px}.topright{gap:7px}#motion select{max-width:62vw}.toggles{gap:10px}.toggle{font-size:.83rem}}@media(min-width:791px){#closeSide{display:none}}
+#similar{max-width:min(340px,85vw)}
+</style></head>
+<body><header><div class="brand"><svg viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="#54e0b2" stroke-width="3" stroke-linecap="round"><path d="M13 5h12M3 13h9m14 0h9"/><path d="M3 21h32l-8 6H11z" stroke="#e9f5ff"/></svg>Project+ Stage Atlas<small>v3.2.1</small></div><div class="buttons"><button id="mobile" class="strong">Stages</button><button id="browse">All data</button><button id="downloads">Downloads</button><button id="info">Guide &amp; sources</button></div></header>
+<div id="loading">Loading stage measurements…</div>
+<div id="layout" hidden>
+<aside id="aside"><div class="row spread" style="margin:0 3px 12px"><span class="overline">Stage select</span><button id="closeSide">Close</button></div><input type="search" aria-label="Find a stage" id="query" class="search" placeholder="Find stage or alternate" autocomplete="off">
+<div class="filters"><select id="scope" aria-label="Stage list"><option value="base">61 base stages</option><option value="all">All 299 choices</option><option value="outline">172 reference outlines</option><option value="alt">Alternates</option><option value="haz">Hazard variants</option><option value="disc">Brawl disc stages</option><option value="extra">Other modes</option></select></div><div class="row spread" style="padding:0 5px"><span class="overline" id="count"></span><button class="clear" id="resetSearch">Reset</button></div><div class="list" id="list"></div></aside>
+<main id="main"><div id="inner">
+<div class="row spread"><div><div id="meta"></div><h1 id="title"></h1></div><div class="row topright"><span class="label" id="comparelabel">Overlay</span><select aria-labelledby="comparelabel" id="compare"></select></div></div>
+<div class="buttons" id="route"></div><p class="hint" id="sub"></p>
+<div id="records"></div>
+<section class="stage"><div class="stagebar"><div class="toggles" id="layers"></div><div class="tools"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Bounds</button><button id="focus">Terrain</button><button id="ruler">Ruler</button></div></div>
+<div class="plot" id="plot"><canvas id="canvas" aria-label="Stage collision outline. Coordinates are also listed in the tables below."></canvas><div id="coord"></div><div id="desc"></div></div>
+<div id="motion" class="row"></div><div class="legend"><span><i></i>Floor</span><span style="color:var(--mint)"><i></i>Platform</span><span style="color:var(--gold)"><i class="circle"></i>Ledge</span><span style="color:#809ab2"><i></i>Wall / ceiling</span><span style="color:var(--purple)" id="overlayKey"></span><b id="scale" class="small"></b></div>
+</section>
+<div class="statbar" id="stats"></div><div id="annotation" class="hint"></div><div class="tabs" id="tabs"></div><div class="pane" id="pane"></div>
+</div></main></div>
+<dialog id="files" aria-labelledby="filesTitle">
+ <div class="row spread"><h2 id="filesTitle">Downloads</h2><form method="dialog"><button>Close</button></form></div>
+ <div id="standalone"><h3><a href="./index.html" download="ProjectPlus-3.2.1-Stage-Atlas.html">Offline viewer · HTML</a></h3>
+ <p>Open this single file in a current browser. The outlines, motion samples and measurements are built in.</p></div>
+ <h3><a id="archive" href="./ProjectPlus-3.2.1-Stage-Data.zip" download>Complete dataset · ZIP</a></h3>
+ <p>Includes 28 CSV tables, atlas.json and a guide. Start with Versus.csv for the full roster and Reference_surfaces.csv for individual platforms.</p>
+ <p>For a smaller export, open All data and filter the list, or use File details to save one stage as JSON.</p>
+ <a href="https://github.com/smeagol44/pplusstagetech" target="_blank" rel="noreferrer">Source on GitHub</a>
+</dialog>
+<dialog id="help"><div class="row spread"><h2>Reading the atlas</h2><button onclick="this.closest('dialog').close()">Close</button></div>
+<h3>Finding a stage</h3><p>Choose a base stage, then a shortcut or a menu variant. Searching includes alternate names, source files and layout families. Hold L, R or Z while confirming a stage in Project+. L + Start opens the alternate layout menu and R + Start opens the reskin menu. Tapping Z over a slot toggles hazards. The two-digit menu index starts at 00.</p>
+<h3>How many stages?</h3><p>61 icons, 183 shortcut variants and 55 submenu choices give 299 selections. The 172 reference outlines filter keeps one example per group. An outline groups matching collision segments and ledge flags at 0.01-unit precision in the primary reference pose. Including the four blast lines gives 174 groups. Alternate phases, motion, appearance and hazards can still vary. Under Surfaces, use Same outline to jump between matching choices.</p><h3>Using the outline</h3><p>Drag to pan. Scroll or use + and − to zoom. Bounds frames the blast rectangle. Terrain fits the selected collision records, including objects parked far outside the screen. Hover over a segment to inspect it. Use Ruler and select two points to measure a distance. The purple overlay uses the other selection’s reference pose and the same origin and units.</p>
+<h3>What the measurements mean</h3><p>All coordinates use game units, with positive X to the right and positive Y up. Red lines give the signed KO limits. Blue dashes give camera limits. The ledge span uses the outer in-bounds ledge flags in the selected records. It may include gaps. The widest continuous solid floor and its endpoint heights appear under Surfaces. Drop-through platforms are green. Floors with the same type and connected endpoints are grouped within a collision object.</p>
+<p>A pose is an inspection of stored geometry. It can include alternate phases, hidden objects or unused data. Switch records independently to look at other sets. The module controls which objects are present, including moving or disappearing terrain. The motion control samples individual platform clips. It does not simulate a match. The surface and collision tables describe the reference pose even while a clip is playing.</p>
+<h3>Coverage &amp; evidence</h3><p>All 61 Versus slots and 299 selections are indexed, including the 12 base-disc choices. Other modes includes extra stage parameters, five target layouts and Stage Builder pieces. Campaign rooms and player-created maps are outside the Versus roster. Results and credits can lack playable geometry.</p>
+<p>Map data comes from Project+ v3.2.1 Wii and public Brawl scene files. Labels are normalized from the release and community references. This independent extraction has not been play-tested on Wii or Dolphin. See File details for individual provenance.</p><div id="sources"></div></dialog>
+<dialog id="catalog"><div class="row spread"><h2>All stage measurements</h2><button onclick="this.closest('dialog').close()">Close</button></div><p class="hint">Reference poses in game units. Select a heading to sort, or a stage to inspect it.</p><div class="row"><input id="cq" placeholder="Search 299 selections" type="search" aria-label="Search table"><label class="toggle"><input id="baseonly" type="checkbox">Base only</label><button id="csv">Export filtered CSV</button></div><div id="grid"></div></dialog>
+<script>
+const $=id=>document.getElementById(id), h=x=>String(x??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[v])), fmt=(x,d=2)=>x==null?'—':typeof x==='number'?String(+x.toFixed(d)):String(x);
+const opt=(v,t,sel)=>'<option value="'+h(v)+'" '+(sel?'selected':'')+'>'+h(t)+'</option>',bt=(v,t,sel)=>'<button data-value="'+h(v)+'" class="'+(sel?'active':'')+'">'+h(t)+'</button>';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’.\- _]/g,'');
+const C=$('canvas'),ctx=C.getContext('2d'),on={Blast:true,Camera:true,Ledges:true,Spawns:false,Grid:true,Aux:false},colors={Blast:'#ff7381',Camera:'#7cbdff',Spawns:'#e9a5fa',Ledges:'#ffcf71',Grid:'#b0c8dc',Aux:'#b0c8dc'};
+let D,V,all,by,stage,F,key,view,P,selection,compare='',paths=[],clip='',frame=0,play=false,last=0,tab='Surfaces',W,H,scale,ox,oy,segments=[],marks=[],ruler=false,drag=null,hover=null,catalogRows=[],sort='baseTitle',asc=1;
+function table(head,rows){if(!rows.length)return '<p class="hint">No records in this selection.</p>';return '<div class="scroller"><table><thead><tr>'+head.map(x=>'<th>'+h(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(line=>'<tr>'+line.map(x=>'<td '+(String(x).length>47?'class="wrap"':'')+'>'+h(fmt(x,4))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function search(r,q){return norm([r.name,r.baseTitle,r.param,r.family,r.pac,r.button].join(' ')).includes(norm(q))}
+const label=r=>r.button==='Default'?r.name:r.name+' · '+r.baseTitle+' / '+r.button;
+function renderList(){
+ const q=$('query').value.trim(),s=$('scope').value;
+ let rs=(s==='extra'?all.filter(r=>r.group!=='Versus'):V.filter(r=>s==='base'&&!q?r.button==='Default':s==='alt'?r.button!=='Default':s==='disc'?r.origin==='Brawl':s==='haz'?r.hazardFamily:true)).filter(r=>search(r,q));
+ if(s==='outline'){
+  let seen=new Set();rs=rs.slice().sort((a,b)=>(b.button==='Default')-(a.button==='Default')||a.name.localeCompare(b.name)).filter(r=>!seen.has(r.outlineID)&&seen.add(r.outlineID)).sort((a,b)=>a.name.localeCompare(b.name))
+ }
+ $('count').textContent=rs.length+' '+(rs.length===1?'entry':'entries');
+ $('list').innerHTML=rs.map(r=>'<button data-id="'+h(r.param)+'" class="'+(stage&&(r.param===stage.param||s==='base'&&!q&&r.param===stage.base||s==='outline'&&stage.outlineID===r.outlineID)?'active':'')+'"><span>'+h(r.name)+(r.button!=='Default'&&r.group==='Versus'?'<br><small>'+h(r.baseTitle)+'</small>':'')+'</span><small>'+h(s==='outline'?r.outlineID:r.group!=='Versus'?r.group:r.button==='Default'?'×'+V.filter(a=>r.base===a.base).length:r.button.replace('Start','S'))+'</small></button>').join('')||'<p class="hint">No matching stages. Try fewer letters or reset the filter.</p>'
+}
+function setStage(param,scroll=true){stage=by[param]||by.Battlefield;key=stage.files[0];if(compare===stage.param){compare='';$('compare').value=''}
+ $('aside').classList.remove('open');$('title').textContent=stage.name;$('meta').textContent=stage.group==='Versus'?stage.baseTitle+'   /   '+stage.button+'   ·   Slot '+stage.slot:stage.group+'   /   '+stage.param;
+ const family=stage.group==='Versus'?V.filter(r=>r.base===stage.base):[];
+ $('route').innerHTML=family.filter(a=>!a.button.includes('Start')).map(a=>bt(a.param,a.button,a.param===stage.param)).join('')+['L','R'].map(k=>{const alts=family.filter(a=>a.button.startsWith(k+'+Start'));return alts.length?'<select aria-label="'+k+' plus Start"><option value="">'+k+' + Start ('+alts.length+')</option>'+alts.map(r=>opt(r.param,r.button.slice(-2)+' · '+r.name,r.param===stage.param)).join('')+'</select>':''}).join('');
+ $('sub').textContent=stage.note;renderList();setFile(key);
+ if(scroll){$('main').scrollTop=0;window.scrollTo(0,0)}
+ try{history.replaceState(null,'','#'+encodeURIComponent(stage.param))}catch{}
+}
+function setFile(k){
+ key=k;F=D.files[k];if(!F){$('records').innerHTML='';$('stats').innerHTML='';$('annotation').textContent='No stage geometry in this entry.';return}
+ selection=stage.views[k];view={...selection,sets:[...selection.sets]};resetView()
+}
+function dropdown(id,title,values,v){return '<label>'+h(title)+' <select id="'+id+'">'+values.map(([k,n])=>opt(k,n,String(v)===String(k))).join('')+'</select></label>'}
+function refreshRecords(){
+ let b='';if(stage.files.length>1)b+=dropdown('file','File',stage.files.map(k=>[k,k.replace(/^STG/,'').replaceAll('_',' ')]),key)
+ if(F.phases){
+  const match=F.phases.findIndex(a=>a.position===view.position&&String(a.sets)===String(view.sets));
+  b+=dropdown('phase','Phase',[...(match<0?[['','Custom']]:[]),...F.phases.map((p,i)=>[i,p.name])],match<0?'':match)
+ }
+ const pp=F.positions.map((p,i)=>[i,p.id+' · '+(p.mode?'Hazards '+p.mode.toLowerCase():p.name)+' ['+(i+1)+']']).filter(([i])=>F.positions[i].valid);
+ F.clipBounds.forEach((a,i)=>pp.push(['c'+i,'Clip · '+a.animation]));
+ if(pp.length>1)b+=dropdown('positions','Bounds',pp,view.position)
+ if(F.collisions.length>1){const choices=[['main','Reference set'],['all','All records']];if(view.choice==='phase'&&view.sets.length>1)choices.push(['phase','Phase sets']);F.collisions.forEach((c,i)=>choices.push([i,'ID '+c.id+' · '+c.lines.length+' segments ['+(i+1)+']']));b+=dropdown('collisions','Collision',choices,view.choice??'main')}
+ const objs=view.sets.flatMap(i=>F.collisions[i].objects.map(o=>[i+'-'+o.id,'#'+o.id+' · '+(o.bone||o.model||'Static')+' ('+o.count+')']));
+ if(objs.length>1)b+=dropdown('objects','Object',[['all','All objects'],...objs],view.object==null?'all':(view.objSet??view.sets[0])+'-'+view.object)
+ if(view.choice||view.object!=null||view.position!==selection.position)b+='<button id="resetview">Reset view</button>';
+ $('records').innerHTML=b;
+ if($('file'))$('file').onchange=e=>setFile(e.target.value);
+ if($('phase'))$('phase').onchange=e=>{if(e.target.value==='')return;let a=F.phases[+e.target.value];view={...selection,position:a.position,sets:[...a.sets],choice:!a.position?null:a.sets.length===1?String(a.sets[0]):'phase',object:null};resetView()};
+ if($('positions'))$('positions').onchange=e=>{let v=e.target.value;view.position=v.startsWith('c')?v:+v;view.dy=key==='STGPLANETZEBES'&&view.position===0?120:0;resetView()};
+ if($('collisions'))$('collisions').onchange=e=>{let v=e.target.value;view.choice=v==='main'?null:v;view.sets=v==='main'?[...selection.sets]:v==='all'?F.collisions.map((_,i)=>i):[+v];view.object=v==='main'?selection.object:null;view.objSet=null;resetView()};
+ if($('objects'))$('objects').onchange=e=>{const [a,b]=e.target.value.split('-');view.object=b==null?null:+b;view.objSet=b==null?null:+a;resetView()};
+ if($('resetview'))$('resetview').onclick=()=>setFile(key)
+}
+function sets(f=F,v=view){return v.sets.filter(i=>v.objSet==null||i===v.objSet).map(i=>f.collisions[i])}
+function include(obj,v=view){return v.object==null||v.object===obj}
+function resetView(){
+ play=false;frame=0;clip='';marks=[];hover=null;$('desc').textContent='';$('coord').textContent='Move pointer to read X / Y';
+ if(String(view.position).startsWith('c')){let b=F.clipBounds[+view.position.slice(1)];P={...b,points:{},blastWidth:b.right-b.left,blastHeight:b.top-b.bottom}}else P=F.positions[view.position];
+ refreshRecords();setupMotion();stats();pane();fit(false);
+}
+function setupMotion(){
+ const eligible=F.paths.filter(q=>sets().some(c=>q.collision===c.resource)&&include(q.object));paths=eligible;
+ const aa=[...new Set(eligible.map(a=>a.animation))];$('motion').innerHTML='';if(!aa.length)return;
+ const clipName=s=>s.replace('StgVillageFuyuuAshiba_Half','Hazards off').replace('StgVillageFuyuuAshiba','Hazards on').replace(/.*__HazardOn/,'Hazards on').replace(/.*__HazardOff/,'Hazards off').replace(/.*Plat_Har[z]?ardsOff/,'Hazards off').replace('waaa','Side platforms');
+ $('motion').innerHTML=dropdown('clips','Motion',[['','Reference pose'],...aa.map(a=>[a,clipName(a)])],clip)+'<button id="play">Play</button><input type="range" step="1" id="time" min="0" aria-label="Animation frame"><output id="fr"></output>';
+ function update(){const a=paths.find(q=>q.animation===clip)||paths[0];$('time').max=a.frames-1;$('time').value=frame;$('clips').value=clip;$('fr').textContent='Frame '+Math.floor(frame)+' / '+(a.frames-1);$('play').textContent=play?'Pause':'Play'}
+ const chosen=()=>aa.find(n=>n.includes('5Phase'))||aa[0];
+ $('clips').onchange=e=>{clip=e.target.value;frame=0;play=false;update();draw()};
+ $('time').oninput=e=>{if(!clip)clip=chosen();play=false;frame=+e.target.value;update();draw()};
+ $('play').onclick=()=>{if(!clip)clip=chosen();play=!play;last=performance.now();update();if(play)requestAnimationFrame(tick)};
+ update()
+}
+function tick(t){if(!play||!$('time'))return;frame=(frame+Math.min(100,t-last)*.06)%(+$('time').max+1);last=t;$('time').value=Math.floor(frame);$('fr').textContent='Frame '+Math.floor(frame)+' / '+$('time').max;draw();requestAnimationFrame(tick)}
+function listLines(f,v){
+ const ls=[];for(const c of sets(f,v))for(const l of c.lines)if(include(l.obj,v)&&(on.Aux||!l.aux))ls.push({...l,c:c.resource,y1:l.y1+v.dy,y2:l.y2+v.dy});return ls
+}
+function dim(){W=$('plot').clientWidth;H=$('plot').clientHeight;let d=Math.min(devicePixelRatio||1,2);C.width=W*d;C.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+function rect(p){return [p.left,p.right,p.bottom,p.top]}
+function compareData(){if(!compare||!by[compare]||compare===stage.param)return null;let r=by[compare],k=r.files[0],f=D.files[k],v=r.views[k];return {r,f,v,p:f.positions[v.position]}}
+function fit(terrain){
+ if(!P)return;dim();let other=compareData(),a=rect(P),lines=listLines(F,view);
+ if(other){let b=rect(other.p);a=[Math.min(a[0],b[0]),Math.max(a[1],b[1]),Math.min(a[2],b[2]),Math.max(a[3],b[3])];lines=lines.concat(listLines(other.f,other.v))}
+ if(terrain&&lines.length){const xs=lines.flatMap(l=>[l.x1,l.x2]),ys=lines.flatMap(l=>[l.y1,l.y2]);a=[Math.min(...xs),Math.max(...xs),Math.min(...ys),Math.max(...ys)]}
+ const [l,r,b,t]=a;scale=Math.min((W-90)/Math.max(12,r-l),(H-64)/Math.max(12,t-b));ox=W/2-(r+l)/2*scale;oy=H/2+(b+t)/2*scale;draw()
+}
+const X=x=>ox+x*scale,Y=y=>oy-y*scale,local=(x,y)=>[(x-ox)/scale,(oy-y)/scale];
+function line(x,y,a,b,color,width=1,dash=[]){ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.moveTo(X(x),Y(y));ctx.lineTo(X(a),Y(b));ctx.stroke();ctx.setLineDash([])}
+function dot(x,y,color,r=4){ctx.beginPath();ctx.arc(X(x),Y(y),r,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle='#0a1522';ctx.lineWidth=1;ctx.stroke()}
+function textAt(x,y,t,color,align='center'){ctx.fillStyle=color;ctx.font='12px ui-monospace, monospace';ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}
+function frameBox(l,r,b,t,c,dash,width){if(l==null||r==null)return;ctx.strokeStyle=c;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.strokeRect(X(l),Y(t),(r-l)*scale,(t-b)*scale);ctx.setLineDash([])}
+function stageLines(f,v,p,overlay=false){
+ const col=overlay?'#c5a4ff':'#ff7381';
+ if(on.Blast){frameBox(p.left,p.right,p.bottom,p.top,col,overlay?[7,5]:[],1.8);
+ if(!overlay){const cx=Math.min(W-45,Math.max(43,X((p.left+p.right)/2))),cy=Math.min(H-23,Math.max(23,Y((p.bottom+p.top)/2)));
+ textAt(cx,Y(p.top)-14,fmt(p.top),col);textAt(cx,Y(p.bottom)+14,fmt(p.bottom),col);textAt(X(p.left)-6,cy,fmt(p.left),col,'right');textAt(X(p.right)+6,cy,fmt(p.right),col,'left')}}
+ if(on.Camera)frameBox(p.camLeft,p.camRight,p.camBottom,p.camTop,overlay?'#c5a4ffae':'#7cbdffb5',[5,5],1.3);
+ let ls=listLines(f,v);
+ if(!overlay&&clip)for(let q of paths.filter(a=>a.animation===clip)){
+  let i=Math.floor(frame/q.step),u=frame/q.step-i,A=q.samples[i],B=q.samples[Math.min(i+1,q.samples.length-1)];if(!A)continue;
+  const [x1,y1,x2,y2]=A.map((x,j)=>x+(B[j]-x)*u);let test=l=>l.c===q.collision&&l.obj===q.object&&q.planes.includes(l.i);let r=ls.find(test);if(!r)continue;
+  ls=ls.filter(l=>!test(l));ls.push({...r,x1,y1,x2,y2,span:Math.abs(x2-x1)});
+  ctx.beginPath();ctx.strokeStyle='#62e0c465';ctx.lineWidth=1.2;ctx.setLineDash([4,4]);q.samples.forEach((z,j)=>{if(j%Math.ceil(q.samples.length/800)===0)ctx.lineTo(X((z[0]+z[2])/2),Y((z[1]+z[3])/2))});ctx.stroke();ctx.setLineDash([])
+ }
+ if(!overlay)segments=ls;
+ for(let l of ls){const plat=l.kind==='Platform',floor=l.kind==='Floor',mixed=l.kind==='Mixed';const c=overlay?'#c5a4ffb8':l.aux?'#9a85b483':plat?'#50e9b8':floor?'#f3f8ff':mixed?'#c3d5e7':'#839db6';
+ line(l.x1,l.y1,l.x2,l.y2,c,overlay?2:floor||plat?3.6:2,overlay?[6,4]:[])}
+ if(on.Ledges)for(let c of sets(f,v))for(let l of c.ledges)if(include(l.obj,v))dot(l.x,l.y+v.dy,overlay?'#c5a4ff':'#ffcf71',4.4);
+ if(!overlay&&on.Spawns)for(let [k,pt] of Object.entries(p.points))if(/^(Player|Rebirth)\d+N$/.test(k)){let a=k[0]==='P',color=a?'#efa6fa':'#b6c5ff';dot(pt[0],pt[1],color,4.5);textAt(X(pt[0]),Y(pt[1])-12,a?'P'+(+k.slice(6,-1)+1):'R',color)}
+ if(f.blockMarkers&&v.object==null){
+  const blocks=f.blockMarkers,ink=overlay?'#c5a4ffb8':'#ffcf71';
+  for(let a of [...blocks.platforms,blocks.pow]){
+   if(a.blocks){
+    line(a.collisionX1,a.top,a.collisionX2,a.top,ink,1,[4,4]);
+    frameBox(a.x1,a.x2,a.bottom,a.top,ink,[],1);
+    if(scale>2)for(let j=1;j<a.blocks;j++)line(a.x1+j*a.spacing,a.bottom,a.x1+j*a.spacing,a.top,ink,.65)
+   }
+   line(a.x1,a.top,a.x2,a.top,ink,2.6,overlay?[6,4]:[]);
+   if(!overlay)segments.push({kind:a.blocks?'Block row':'POW',materialName:'Reconstructed',x1:a.x1,x2:a.x2,y1:a.top,y2:a.top,span:a.width});
+  }
+ }
+ if(!overlay)for(let a of f.targets){dot(a.x,a.y,'#ff7381',6);dot(a.x,a.y,'#ffffff',2.6)}
+}
+function draw(){
+ if(!P||!(scale>0))return;ctx.clearRect(0,0,W,H);ctx.lineCap='round';let a=local(0,H),b=local(W,0);
+ let n=65/scale,u=10**Math.floor(Math.log10(n)),step=[1,2,2.5,5,10].find(s=>s*u>=n)*u;
+ if(on.Grid){
+ for(let x=Math.ceil(a[0]/step)*step,i=0;x<b[0]&&i++<100;x+=step){line(x,a[1],x,b[1],'#182a3b');if(Math.abs(x)>.0001)textAt(X(x),H-12,fmt(x),'#7891a8')}
+ for(let y=Math.ceil(a[1]/step)*step,i=0;y<b[1]&&i++<100;y+=step){line(a[0],y,b[0],y,'#182a3b');textAt(7,Y(y),fmt(y),'#7891a8','left')}
+ line(a[0],0,b[0],0,'#37526b',1);line(0,a[1],0,b[1],'#37526b',1)}
+ $('scale').textContent=on.Grid?'Grid '+fmt(step,4)+' units':'';
+ let o=compareData();$('overlayKey').textContent=o?'Overlay · '+o.r.name:'';
+ if(o)stageLines(o.f,o.v,o.p,true);stageLines(F,view,P);
+ if(hover&&!play){line(hover.x1,hover.y1,hover.x2,hover.y2,'#ffe589',5)}
+ if(marks.length){for(let p of marks)dot(...p,'#ffbb54');if(marks.length===2){let [a,b]=marks;line(...a,...b,'#ffcb73',2,[4,4]);let dx=b[0]-a[0],dy=b[1]-a[1];$('desc').textContent='ΔX '+fmt(dx)+'   ΔY '+fmt(dy)+'   Distance '+fmt(Math.hypot(dx,dy))}}
+}
+function zoom(x,y,m){let f=Math.max(.002,Math.min(140,scale*m))/scale;ox=x+(ox-x)*f;oy=y+(oy-y)*f;scale*=f;draw()}
+function mouse(e){let r=C.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+C.onwheel=e=>{e.preventDefault();zoom(...mouse(e),Math.exp(-e.deltaY*.0014))};
+C.onpointerdown=e=>{let [x,y]=mouse(e);C.setPointerCapture(e.pointerId);if(ruler){if(marks.length===2)marks=[];marks.push(local(x,y));draw()}else drag=[x-ox,y-oy]};
+C.onpointerup=C.onpointercancel=()=>drag=null;
+C.onpointerleave=()=>{hover=null;if(!ruler)$('desc').textContent='';draw()};
+C.onpointermove=e=>{
+ let [x,y]=mouse(e);if(drag){ox=x-drag[0];oy=y-drag[1];draw()}
+ let [a,b]=local(x,y);$('coord').textContent='X '+fmt(a)+'   Y '+fmt(b);if(ruler||drag)return;
+ let best=8,hit=null;for(let l of segments){let dx=l.x2-l.x1,dy=l.y2-l.y1,t=Math.max(0,Math.min(1,((a-l.x1)*dx+(b-l.y1)*dy)/(dx*dx+dy*dy||1))),dist=Math.hypot(a-l.x1-dx*t,b-l.y1-dy*t)*scale;if(dist<best){hit=l;best=dist}}
+ hover=hit;$('desc').textContent=hit?hit.kind+'  ·  '+hit.materialName+'  ·  ('+fmt(hit.x1)+', '+fmt(hit.y1)+') to ('+fmt(hit.x2)+', '+fmt(hit.y2)+')  ·  ΔX '+fmt(hit.span):'';if(!play)draw()
+};
+
+function liveRows(k){return sets().flatMap(c=>c[k].filter(l=>include(l.obj)).map(l=>({...l,record:c.id,basis:c.objects[l.obj]?.basis,bone:c.objects[l.obj]?.bone})))}
+function stats(){
+ const led=liveRows('ledges').filter(l=>l.x>=P.left&&l.x<=P.right&&l.y+view.dy>=P.bottom&&l.y+view.dy<=P.top).map(l=>l.x);
+ let a=[['Left X',P.left],['Right X',P.right],['Top Y',P.top],['Bottom Y',P.bottom],['Blast width',P.blastWidth],['Blast height',P.blastHeight]];
+ $('stats').innerHTML=a.map(t=>'<div class="stat"><span>'+t[0]+'</span><strong>'+fmt(t[1])+'</strong></div>').join('');
+ let msg=led.length>1?'Outer ledges span '+fmt(Math.max(...led)-Math.min(...led))+' units. Left gap '+fmt(Math.min(...led)-P.left)+' · Right gap '+fmt(P.right-Math.max(...led))+'. ':'No in-bounds ledge pair in this pose. ';
+ if(stage.metrics.floorY!=null&&view.position===selection.position&&key===stage.files[0]&&!view.choice&&view.object===selection.object){msg+='Floor Y '+fmt(stage.metrics.floorY)+' · '+fmt(P.top-stage.metrics.floorY)+' above · '+fmt(stage.metrics.floorY-P.bottom)+' below.'}
+ const unresolved=sets().flatMap(c=>c.objects).filter(o=>include(o.id)&&['Ambiguous','Unresolved'].includes(o.basis)).length;
+ $('annotation').innerHTML=h(msg)+(F.placementNote?'<div class="warning">'+h(F.placementNote)+'</div>':'')+(unresolved?'<div class="warning">'+unresolved+' object(s) shown in local coordinates. Their model placement is uncertain.</div>':'')+(key==='STGPLANETZEBES'&&view.dy?'<div class="warning">Inferred +120 pose. Both position records with ID 100 are available above.</div>':'');
+}
+function visibleSpan(ls){const xs=ls.filter(l=>l.x>=P.left&&l.x<=P.right&&l.y+view.dy>=P.bottom&&l.y+view.dy<=P.top).map(l=>l.x);return xs.length>1?Math.max(...xs)-Math.min(...xs):null}
+function pane(){
+ const m=stage.metrics,ss=liveRows('surfaces'),ls=liveRows('ledges'),cs=liveRows('lines'),movers=F.motion.filter(a=>sets().some(c=>c.resource===a.collision)&&include(a.object));
+ let tabs=['Surfaces','Blast & camera','Spawns','Collision','Movement','Parameters','File details'];
+ if(F.targets.length)tabs.splice(1,0,'Targets');if(stage.reference)tabs.push('Sheet check');
+ if(!tabs.includes(tab))tab=tabs[0];$('tabs').innerHTML=tabs.map(t=>bt(t,t,t===tab)).join('');
+ let s=''; const para=x=>x?'<p>'+h(x)+'</p>':'',hd=x=>'<h2>'+h(x)+'</h2>';
+ if(tab==='Surfaces'){
+ if(stage.outlineID){
+  s+='<div class="row spread"><b>Reference outline '+h(stage.outlineID)+' · '+(stage.peers.length+1)+(stage.peers.length?' choices':' choice')+'</b>'+(stage.peers.length?dropdown('similar','Same outline',[['','Select a variant'],...stage.peers.map(k=>[k,label(by[k])+(by[k].koID!==stage.koID?' · different blast zone':'')])],''):'')+'</div>'
+ }
+ s+=para(stage.mechanics);
+ let other=compareData();if(other)s+=hd('Reference comparison')+table(['Stage','Left','Right','Top','Bottom','Blast W','Blast H','Ledge span'],[[stage.name,P.left,P.right,P.top,P.bottom,P.blastWidth,P.blastHeight,visibleSpan(ls)],[other.r.name,...['left','right','top','bottom','blastWidth','blastHeight','ledgeSpan'].map(k=>other.r.metrics[k])]]);
+ s+='<p class="hint">File geometry · Drop-through runs '+ss.filter(r=>r.kind==='Platform').length+' · Solid runs '+ss.filter(r=>r.kind==='Floor').length+'. Stored objects can belong to different phases.</p>';
+ s+=table(['Surface','Set','Object','Left X','Right X','Width','Left Y','Right Y','Min Y','Max Y','Length','Placement'],ss.map(l=>[l.kind,l.record,l.obj,l.left,l.right,l.width,l.yLeft+view.dy,l.yRight+view.dy,l.yMin+view.dy,l.yMax+view.dy,l.length,l.basis]));
+ if(ls.length)s+=hd('Grabbable edges')+table(['Flag','Set','Plane','X','Y','Side gap','Depth to bottom'],ls.map(l=>[l.side,l.record,l.plane,l.x,l.y+view.dy,l.side==='Left'?l.x-P.left:P.right-l.x,l.y+view.dy-P.bottom]));
+ if(!ss.length)s+=para('This set has no ordinary floor runs. The Collision tab includes mixed and rotating segments.');
+ if(F.blockMarkers){let a=F.blockMarkers;s+=hd('Block rows at rest')+para('Gold lines show reconstructed block faces. Dashed lines extend to the collision endpoints. The POW marker is approximate.')+table(['Group','Blocks','Left','Right','Top','Bottom','Collision L','Collision R'],[...a.platforms,a.pow].map(t=>[t.anchor,t.blocks,t.x1,t.x2,t.top,t.bottom,t.collisionX1,t.collisionX2]))+para(a.pow.qualification)}
+ if(stage.brawlInfo)s+=hd('Brawl layout')+para(stage.brawlInfo.layout)+para(stage.brawlInfo.defaults)
+ }else if(tab==='Blast & camera'){
+ s+=para('Signed marker coordinates. The bounds selector switches records independently of collision sets. Some records are unused in the selected mode.');
+ s+=table(['Rectangle','Left X','Right X','Top Y','Bottom Y','Width','Height'],[['Blast',P.left,P.right,P.top,P.bottom,P.blastWidth,P.blastHeight],['Camera',P.camLeft,P.camRight,P.camTop,P.camBottom,P.camRight-P.camLeft,P.camTop-P.camBottom]]);
+ s+=hd('Position records')+table(['Model or clip','ID','Left','Right','Top','Bottom','Cam L','Cam R','Cam T','Cam B'],[...F.positions,...F.clipBounds].map(q=>[q.name||q.animation,q.id,q.left,q.right,q.top,q.bottom,q.camLeft,q.camRight,q.camTop,q.camBottom]));
+ if(P.transformed)s+=para('This model also has a parent transform. The atlas shows local stage markers. The JSON preserves both coordinate sets.');
+ if(F.settings.length)s+=hd('Camera settings')+table(['Entry','Field of view','Min Z','Max Z','Min tilt','Max tilt','Speed','Rotation X','Rotation Y'],F.settings.map(q=>[q.entry,q.CameraFOV,q.MinimumZ,q.MaximumZ,q.MinimumTilt,q.MaximumTilt,q.CameraSpeed,q.HorizontalRotationFactor,q.VerticalRotationFactor]))
+ }else if(tab==='Spawns'){
+ s+=para('Player0N through Player3N are P1 through P4. Rebirth marks respawn positions. Spawn order and placement can change during play.');
+ s+=table(['Marker','X','Y','Z'],Object.entries(P.points).filter(([k])=>!/^Dead|^Cam/.test(k)).map(([k,pt])=>[k,...pt]))
+ }else if(tab==='Targets'){s+=table(['Target','X','Y','Z','Motion'],F.targets.map(t=>[t.node,t.x,t.y,t.z,t.motion.length?'Moving':'Fixed']))}
+ else if(tab==='Collision'){
+ s+=para('Each row gives one directed collision segment. Coordinates use the reference pose. Flags and type are raw hexadecimal values. Aux includes special-purpose item or Trainer surfaces.');
+ s+=table(['Type','Set','ID','Object','X1','Y1','X2','Y2','Length','Angle °','Material','Type','Flags','Aux','Bone'],cs.map(l=>[l.kind,l.record,l.i,l.obj,l.x1,l.y1+view.dy,l.x2,l.y2+view.dy,l.length,l.angle,l.materialName,'0x'+l.type.toString(16),'0x'+l.flags.toString(16),l.aux?'Yes':'',l.bone]))
+ }else if(tab==='Movement'){
+ s+=para(stage.mechanics)+para('These ranges come from whole animation clips. Scripts can select a smaller interval, change phase or hide objects. A clip may contain several surfaces on the same object. Playback above shows a subset of single-platform paths.');
+ s+=table(['Clip','Bone','Object','Frames','Loop flag','Center X min','Center X max','Min Y','Max Y','Min span','Max span'],movers.map(a=>[a.animation,a.bone,a.object,a.frames,a.loop?'Yes':'No',a.centerXMin,a.centerXMax,a.yMin,a.yMax,a.spanMin,a.spanMax]));
+ if(!movers.length)s+=para('No floor clip was linked to this set. Motion controlled by stage code may still occur.');
+ if(F.tracks.length)s+=hd('Local bone channels')+table(['Clip','Bone','Channel','Start','Min','Max','Last','Frames'],F.tracks.flatMap(t=>Object.entries(t.channels).filter(([k,q])=>Math.abs(q.max-q.min)>.00001).map(([k,q])=>[t.animation,t.bone,k,q.first,q.min,q.max,q.last,t.frames])))
+ }else if(tab==='Parameters'){
+ s+=para(stage.mechanics)+para('STDT settings describe values stored in a file. Provisional labels come from related modules. The current module may ignore them.');
+ if(F.parameters.length)s+=table(['Setting','Value','Unit','Status','Offset','Source','Note'],F.parameters.map(a=>[a.name,a.value,a.unit,a.status,a.offset,a.source,a.note]));
+ if(stage.brawlInfo)s+=para(stage.brawlInfo.defaults);
+ let used=new Set(cs.map(c=>c.material));s+=hd('Surface materials')+table(['Material','ID','Traction','Hit dataset'],F.materials.filter(a=>used.has(a.idx)).map(a=>[a.name,a.idx,a.traction,a.hitData]));
+ if(F.settings.length)s+='<details><summary>Stage and camera fields</summary>'+table(['Field','Value'],Object.entries(F.settings[0]))+'</details>'
+ }else if(tab==='Sheet check'){
+ const b=stage.reference;
+ s+='<p>Row '+b.row+' of <a target="_blank" rel="noreferrer" href="'+h(D.meta.sources.stageStats)+'">mawwwk’s v3.2.1 sheet</a>. Distances use the floor as the vertical reference. Select the matching hazard mode for a direct comparison.</p>'+para(stage.referenceNote);
+ s+=table(['Measure','Sheet','Extracted reference'],[['Ledge span',b.Width,m.ledgeSpan],['Top above floor',b.Top,P.top-m.floorY],['Bottom below floor',b.Bottom,m.floorY-P.bottom],['Left gap',b.Side,m.leftGap],['Right gap',b.Side,m.rightGap]]);
+ s+=para('Sheet platform heights and width in game units')+table(['Stage','Low','High','Width'],[[b.Stage,b.LowY,b.HighY,b.WidthPlat]])+para('The sheet gives one side value. Differences between left and right are preserved. See Surfaces for every individual platform and Movement for clip limits.')
+ }else{
+ const src=F.source;
+ s+=hd(stage.name)+table(['Property','Value'],[['Source',F.origin==='Brawl'?'Brawl · noclip.website':'Project+ v3.2.1 Wii'],['File',src.filename],['Stage parameter',stage.param],['Base slot',stage.slot],['Shortcut',stage.button],['Code',stage.code],['Module',stage.module],['Music list',stage.music],['Layout family',stage.family],['Hazard family',stage.hazardFamily],['Slot hazard preset',stage.rss?(stage.rss.hazards?'On':'Off'):null],['Load rule',stage.loadRule],['Stage files',stage.loads.join(', ')],['Flags',stage.flags.join(', ')||'None'],['Wild mode speed',stage.wildSpeed],['SHA-256',src.sha256]]);
+ s+='<p><a target="_blank" rel="noreferrer" href="'+h(src.viewer||D.meta.sources.release)+'">Source for this file</a></p>';
+ if(stage.brawlInfo)s+=stage.brawlInfo.sources.map((x,i)=>'<a href="'+h(x)+'" target="_blank" rel="noreferrer">Brawl reference '+(i+1)+'</a> ').join('');
+ s+='<p><button id="filejson">Export stage JSON</button></p>'
+ }
+ $('pane').innerHTML=s;if($('similar'))$('similar').onchange=e=>{if(e.target.value)setStage(e.target.value)};if($('filejson'))$('filejson').onclick=()=>save(key+'.json',JSON.stringify({route:stage,selectedFile:key,measurements:F},null,2),'application/json')
+}
+const columns={baseTitle:'Slot',button:'Input',name:'Selection',outlineID:'Outline',left:'Left',right:'Right',top:'Top',bottom:'Bottom',blastWidth:'Blast W',blastHeight:'Blast H',ledgeSpan:'Ledge span',leftGap:'Gap L',rightGap:'Gap R',floorY:'Floor Y',aboveFloor:'Above',belowFloor:'Below',platformRuns:'Soft runs',camTop:'Cam top',origin:'Source'};
+function catalog(){
+ catalogRows=V.filter(r=>(!$('baseonly').checked||r.button==='Default')&&search(r,$('cq').value)).map(r=>({...r,...r.metrics})).sort((a,b)=>a[sort]==null?1:b[sort]==null?-1:asc*(typeof a[sort]==='string'?a[sort].localeCompare(b[sort]):a[sort]-b[sort]));
+ $('grid').innerHTML='<div class="scroller"><table><thead><tr>'+Object.entries(columns).map(([k,t])=>'<th data-sort="'+k+'">'+t+(k===sort?(asc>0?' ▴':' ▾'):'')+'</th>').join('')+'</tr></thead><tbody>'+catalogRows.map(r=>'<tr>'+Object.keys(columns).map(k=>'<td>'+(k==='baseTitle'?'<button data-id="'+h(r.param)+'">'+h(r[k])+'</button>':h(fmt(r[k],3)))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="hint">'+catalogRows.length+' selections · Outer ledge span includes gaps. Soft runs count connected drop-through segments in the reference set. Some platforms can be inactive.</p>'
+}
+function save(name,s,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function start(){
+ all=D.routes.filter(r=>r.files.length);V=all.filter(r=>r.group==='Versus');by=Object.fromEntries(all.map(r=>[r.param,r]));
+ $('loading').hidden=true;$('layout').hidden=false;$('layers').innerHTML=Object.keys(on).map(t=>'<label class="toggle" style="color:'+colors[t]+'"><input type="checkbox" data-key="'+t+'" '+(on[t]?'checked':'')+'>'+t+'</label>').join('');
+ $('layers').onchange=e=>{on[e.target.dataset.key]=e.target.checked;draw()};
+ $('compare').innerHTML=opt('','No overlay')+V.map(r=>opt(r.param,label(r))).join('');
+ $('compare').onchange=e=>{compare=e.target.value;if(compare===stage.param){compare='';e.target.value=''}fit(false);pane()};
+ $('list').onclick=e=>{let id=e.target.closest('[data-id]')?.dataset.id;if(id)setStage(id)};
+ $('scope').onchange=renderList;$('query').oninput=renderList;$('resetSearch').onclick=()=>{$('query').value='';$('scope').value='base';renderList()};
+ $('route').onclick=e=>{if(e.target.dataset.value)setStage(e.target.dataset.value)};$('route').onchange=e=>{if(e.target.value)setStage(e.target.value)};
+ $('tabs').onclick=e=>{if(e.target.dataset.value){tab=e.target.dataset.value;pane()}};
+ $('in').onclick=()=>zoom(W/2,H/2,1.35);$('out').onclick=()=>zoom(W/2,H/2,1/1.35);$('fit').onclick=()=>fit(false);$('focus').onclick=()=>fit(true);
+ $('ruler').onclick=()=>{marks=[];ruler=!ruler;$('ruler').classList.toggle('active',ruler);$('desc').textContent=ruler?'Choose two points to measure their distance.':'';draw()};
+ $('mobile').onclick=()=>$('aside').classList.add('open');$('closeSide').onclick=()=>$('aside').classList.remove('open');
+ $('downloads').onclick=()=>$('files').showModal();
+ if(location.protocol==='file:'){
+  $('standalone').hidden=true;
+  $('archive').href='https://smeagol44.github.io/pplusstagetech/ProjectPlus-3.2.1-Stage-Data.zip';
+  $('archive').textContent+=' (online)';
+ }
+ $('info').onclick=()=>$('help').showModal();$('browse').onclick=()=>{catalog();$('catalog').showModal()};
+ $('sources').innerHTML=Object.entries(D.meta.sources).map(([n,u])=>'<div><a href="'+h(u)+'" target="_blank" rel="noreferrer">'+h(({release:'Project+ v3.2.1 release',menu:'Project+ controls',dataFormats:'BrawlCrate file definitions',discIndex:'noclip.website · Brawl scene index',stageStats:'mawwwk · Project+ stage stats',roster:'Community stage list',changes:'v3.2.1 changes',changes32:'v3.2 changes',wiki:'SmashWiki · Project+',finalDestination:'Luckey Faraday · Final Destination data'})[n])+'</a></div>').join('');
+ $('baseonly').onchange=$('cq').oninput=catalog;$('grid').onclick=e=>{let id=e.target.dataset.id,k=e.target.dataset.sort;if(id){$('catalog').close();setStage(id)}else if(k){asc=sort===k?-asc:1;sort=k;let x=$('grid').firstChild.scrollLeft;catalog();$('grid').firstChild.scrollLeft=x}};
+ $('csv').onclick=()=>{let keys=Object.keys(columns);save('ProjectPlus-Stage-Comparison.csv','\ufeff'+[keys,...catalogRows.map(r=>keys.map(k=>r[k]??''))].map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv')};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('aside').classList.remove('open');if(ruler)$('ruler').click()}});
+ let initial=location.hash.slice(1);setStage(by[initial]?initial:'Battlefield',false);
+ window.addEventListener('resize',()=>fit(false));
+}
+(async()=>{try{
+ const bytes=Uint8Array.from(atob('DATA_GZIP'),a=>a.charCodeAt(0));D=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();start()
+}catch(e){$('loading').hidden=false;$('loading').textContent='The atlas could not open. Use a current version of Firefox, Chrome, Safari or Edge. '+e.message;console.error(e)}})()
+</script></body></html>

@@ -1,0 +1,48 @@
+name: Publish Stage Atlas
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate measurements and build the viewer
+        run: python3 build.py
+      - name: Check the embedded JavaScript
+        run: |
+          python3 - <<'PY' | node --check
+          from pathlib import Path
+          html = Path("dist/index.html").read_text(encoding="utf-8")
+          print(html.split("<script>", 1)[1].split("</script>", 1)[0])
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v4
