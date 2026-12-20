@@ -1,0 +1,67 @@
+.compareButton{display:inline-flex;align-items:center;gap:8px;border-color:#428b80;color:var(--mint);background:#12332f;font-weight:650}
+.compareButton:hover{background:#1c4841}
+.compareButton svg{width:19px;height:19px}
+#stagePicker{width:min(96vw,640px);padding:0}
+#stagePicker form{display:flex;flex-direction:column;max-height:86dvh}
+#stagePicker h2,#comparison h2{margin:0}
+.pickHead,.pickFoot{padding:16px 18px}
+.pickFoot{border-top:1px solid var(--edge)}
+#pickResults{overflow-y:auto;min-height:70px;height:min(43dvh,430px);padding:4px 10px;border-top:1px solid var(--edge);scrollbar-color:#3a5166 transparent}
+#pickResults button{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:9px;border:1px solid transparent;background:transparent}
+#pickResults button:hover{background:#182f40}
+#pickResults button[aria-pressed=true]{background:#133431;color:var(--mint)}
+#pickResults button[disabled]{opacity:.6;cursor:default}
+#pickResults button small{margin-left:auto;text-align:right}
+.pickIcon{display:grid;place-items:center;flex:none;width:21px;height:21px;border:1px solid #496278;border-radius:5px;font-weight:600}
+[aria-pressed=true] .pickIcon{border-color:var(--mint)}
+#pickTray{margin:12px 0}
+.stageTag{display:inline-flex;align-items:stretch;max-width:100%;background:#142334;border:1px solid #35485d;color:var(--tone);border-radius:7px;overflow:hidden;font-size:.875rem;line-height:1.3}
+.stageTag button,.stageTag .tagName{border:0;background:none;padding:7px 9px;font-size:inherit;line-height:inherit;color:inherit;border-radius:0}
+.stageTag button:hover{background:#283e51}
+.stageTag button:focus-visible{outline-offset:-2px}
+.stageTag .tagName{display:flex;gap:7px;align-items:center;overflow-wrap:anywhere;min-width:0;text-align:left}
+.stageTag .remove{border-left:1px solid #35485d;padding:3px 9px;font-size:1.1rem}
+.tagName small{font-size:.73rem;letter-spacing:.045em;text-transform:uppercase}
+.tagName svg{flex:none}
+#compareBar{margin-top:14px}
+#compareBar,#pickTray,#stageTags{gap:7px}
+#stageTags{min-width:0}
+.segmented{display:inline-flex;align-items:stretch;border-radius:7px;overflow:hidden;border:1px solid #36495c}
+.segmented button{border:none;border-radius:0;font-size:.86rem;padding:6px 11px}
+.segmented button+button{border-left:1px solid #36495c}
+.segmented button[aria-pressed=true]{background:#185046;color:#a4ffdf}
+.segmented button:focus-visible{outline-offset:-2px}
+#compareBar+.stage{margin-top:10px}
+#comparison{margin-top:16px}
+#comparison .cmpIntro{margin:7px 0 12px;line-height:1.4}
+#comparison .scroller{margin:10px 0;max-height:470px;isolation:isolate;scrollbar-color:#3a5166 transparent}
+#comparison table{border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:var(--tableWidth)}
+#comparison th{white-space:normal;overflow-wrap:anywhere}
+#comparison th:first-child{width:162px;position:sticky;left:0;z-index:2}
+#comparison tbody th{top:auto;z-index:1;background:#101e2c;font-weight:450}
+#comparison tbody tr:nth-child(even){background:#101c2a}
+#comparison tr:hover td{background:#162939}
+#comparison td small{display:inline-block;min-width:50px;margin-left:8px;color:var(--tone)}
+#comparison td small.equal{color:#869bac}
+#comparison .metricGroup{font-size:.8rem;background:#192b3d;color:#b7cce0;text-align:left;font-weight:650}
+#comparison .metricGroup span{position:sticky;left:12px}
+#comparison .toggle{color:var(--muted)}
+#comparison button{padding:6px 10px}
+#comparison input[type=text]{width:100%;margin:8px 0}
+#comparison .empty{padding:18px;text-align:center;color:var(--muted)}
+#baselabel{border-top:1px solid var(--edge);margin:20px 0 0;padding-top:15px}
+@media(max-width:640px){
+ #comparison th:first-child{width:112px}
+ #comparison td,#comparison th{padding:8px 6px;font-size:.82rem}
+ #comparison td small{display:block;margin:2px 0 0}
+ #comparison .scroller{max-height:58dvh}
+ .pickHead,.pickFoot{padding:12px}
+ .pickFoot{gap:5px}
+ #pickResults button{padding:8px 4px}
+ #pickResults button small{max-width:42%}
+ #stagePicker form{max-height:90dvh}
+ .tagName small{font-size:.7rem}
+ .stageTag button,.stageTag .tagName{padding:6px 8px}
+ #compareBar .buttons{gap:4px}
+ .compareButton{padding:8px}
+}

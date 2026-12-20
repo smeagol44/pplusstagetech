@@ -61,6 +61,11 @@ def main():
     with ZipFile(ARCHIVE) as archive:
         raw = validate(archive)
     template = (ROOT / "viewer.html").read_text(encoding="utf-8")
+    for ext in ("css", "js"):
+        marker = f"/* COMPARISON_{ext.upper()} */"
+        if template.count(marker) != 1:
+            raise ValueError(f"Expected one {marker} in viewer.html")
+        template = template.replace(marker, (ROOT / f"comparison.{ext}").read_text(encoding="utf-8"))
     if template.count("DATA_GZIP") != 1 or ARCHIVE.name not in template:
         raise ValueError("Viewer template is missing its data slot or download link")
     payload = base64.b64encode(gzip.compress(raw, compresslevel=6, mtime=0)).decode("ascii")

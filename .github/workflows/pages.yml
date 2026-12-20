@@ -28,6 +28,8 @@ jobs:
           html = Path("dist/index.html").read_text(encoding="utf-8")
           print(html.split("<script>", 1)[1].split("</script>", 1)[0])
           PY
+      - name: Test stage comparisons against the complete roster
+        run: node test-comparison.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
